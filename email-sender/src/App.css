@@ -1,0 +1,26 @@
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background: #f8f9fa;
+}
+
+.header {
+  background: #0077ff;
+  padding: 12px 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+.app-content {
+  padding: 20px;
+}
